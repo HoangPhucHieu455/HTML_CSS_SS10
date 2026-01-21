@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hihi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- 
+    Flex box : giúp căn chỉnh các phần tử , dàn layout theo chiều ngang và theo
+    chiều dọc :
+    trước đó ếu kh có flex box (float, margin)
+
+    1. hai khái niệm quan trọng trong flex-box
+    + flex-container : thùng chứa cha
+    + flex-item : các phần tử con bên trong thùng chứa cha
+
+    2. muốn 1 khối trở thành flex-box thì phải có giá trị thuộc tính
+    display: flex;(none,inline,block,inline-block)
+
+    3. Trục trong flex
+     chia làm 2 trục
+        + main axis : trục chính (mặc định là chiều ngang)
+        + cross axis : trục phụ (mặc định là chiều dọc)
+        ==> 2 trục này luôn vuông góc với nhau
+    
+    4. flex-direction
+        + row : trục chính là chiều ngang (main-axis) dọc (cross-axis) (giá trị mặc định)
+        + row-reverse : trục chính là chiều ngang nhưng ngược lại
+        + column : trục chính là chiều dọc (cross-axis) chiều ngang (main-axis)
+        + column-reverse : trục chính là chiều dọc nhưng ngược lại
+
+    5. justify-content : căn chỉnh các phần tử trên trục chính (main-axis)
+        5.1: flex-start : căn về bên trái (mặc định)
+        5.2: flex-end : căn về bên phải
+        5.3: center : căn giữa
+        5.4: space-evenly : khoảng cách đều nhau
+        5.5: space-between : khoảng cách giữa các phần tử bằng nhau, phần tử đầu và cuối sát
+         vào 2 mép của thùng chứa cha
+        5.6: space-around : khoảng cách giữa các phần tử bằng nhau, phần tử đầu và cuối cách
+         mép thùng chứa cha 1 nửa khoảng cách giữa các phần tử
+    6. align-items : căn chỉnh các phần tử trên trục phụ (cross-axis)
+        6.1: flex-start : căn về bên trên
+        6.2: flex-end : căn về bên dưới
+        6.3: center : căn giữa
+        6.4: stretch : giãn đều chiều cao các phần tử (mặc định)
+        6.5: baseline : căn theo dòng chữ
+    7. flex-wrap : cho phép các phần tử xuống dòng
+        + nowrap : không xuống dòng khi có phần tử khác chèn lên (mặc định)
+        + wrap : xuống dòng
+        + wrap-reverse : xuống dòng ngược lại
+    8. gap : khoảng cách giữa các phần tử trong flex-box
+    9. order : thứ tự hiển thị của các phần tử trong flex-box
+        order: giá trị mặc định là 0
+        (phần tử nào có giá trị order nhỏ hơn sẽ hiển thị trước,nhận cả giá trị âm)
+    10. align-content : căn chỉnh khoảng cách giữa các dòng theo trục dọc 
+        + flex-start : căn về bên trên
+        + flex-end : căn về bên dưới
+        + center : căn giữa
+        + space-between : khoảng cách giữa các dòng bằng nhau, dòng đầu và cuối sát
+         vào 2 mép của thùng chứa cha
+        + space-around : khoảng cách giữa các dòng bằng nhau, dòng đầu và cuối cách
+         mép thùng chứa cha 1 nửa khoảng cách giữa các dòng
+        + stretch : giãn đều chiều cao các dòng (mặc định)
+     -->
+    
+
+    <div class="container">
+        <div class="item item1">1</div>
+        <div class="item item2">2</div>
+        <div class="item item3">3</div>
+        <div class="item item4">4</div>
+        <div class="item item5">5</div>
+    </div>
+</body>
+
+</html>
